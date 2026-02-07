@@ -1,0 +1,17 @@
+{
+  "name": "@llm-vault/root",
+  "version": "1.0.0",
+  "description": "LLM Vault - Monorepo root",
+  "private": true,
+  "scripts": {
+    "build": "pnpm -r build",
+    "test": "pnpm -r test",
+    "lint": "pnpm -r lint"
+  },
+  "devDependencies": {
+    "@types/node": "^25.2.1",
+    "tsup": "^8.5.1",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.18"
+  }
+}

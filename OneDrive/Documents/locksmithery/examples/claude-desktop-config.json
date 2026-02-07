@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "llm-vault": {
+      "command": "node",
+      "args": ["C:/path/to/locksmithery/packages/mcp-server/dist/index.js"],
+      "env": {
+        "VAULT_API_URL": "http://localhost:3000/api",
+        "VAULT_API_TOKEN": "your-jwt-token-here"
+      }
+    }
+  }
+}

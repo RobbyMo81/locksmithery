@@ -1,0 +1,14 @@
+{
+  "name": "@llm-vault/mcp-server",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "scripts": {
+    "build": "tsup src/index.ts --format esm",
+    "dev": "tsup src/index.ts --format esm --watch --onSuccess 'node dist/index.js'"
+  },
+  "dependencies": {
+    "@llm-vault/core": "workspace:*",
+    "@modelcontextprotocol/sdk": "^1.26.0"
+  }
+}
